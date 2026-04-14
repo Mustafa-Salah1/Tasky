@@ -68,7 +68,7 @@ lib/
 1. Clone the project:
 
 ```
-git clone https://github.com/your-username/task-app.git
+git clone https://github.com/Mustafa-Salah1/Tasky.git
 ```
 
 2. Go to project folder:
